@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(185, 185, 216);
+}
+
+
+.waper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.waper .loder {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0 20px;
+}
+
+.loder .loding {
+    background: rgb(238, 5, 5);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin: 0 10px;
+    animation: load 0.8s ease infinite;
+}
+
+.loder .loding.one {
+    animation-delay: 0.3s;
+}
+
+.loder .loding.tow {
+    animation-delay: 0.4s;
+}
+
+.loder .loding.thre {
+    animation-delay: 0.5s;
+}
+
+
+
+
+@keyframes load {
+    0% {
+        width: 40px;
+        height: 40px;
+    }
+    50% {
+        width: 30px;
+        height: 30px;
+    }
+} 
